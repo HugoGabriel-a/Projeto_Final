@@ -11,10 +11,10 @@ generator client {
 
 datasource db {
   provider = "postgresql"
-  // url      = env("DATABASE_URL")
+  url      = env("DATABASE_URL")
 }
 
-model Usuario{
+model Usuario {
   id String @id @default(uuid())
   nome String
   senha String
